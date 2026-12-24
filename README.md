@@ -23,10 +23,10 @@ FORM is a fictional brand created for this design study. It is not a real brand,
 
 ## Design Concept
 
-- **Color**: Pure white `#FAFAFA` × near-black `#111111` × warm sand `#D4C4A8` (accent only)
+- **Color**: Pure white `#FAFAFA` × near-black `#111111` × warm sand `#D4C4A8` (only on what the reader selects)
 - **Typography**: Bebas Neue (display) × Outfit (body)
 - **Aesthetic**: Architecture studio portfolio × quiet luxury
-- **UX**: Extreme white space, 1px borders only, no decorative cursor, minimal animation, grid strictly enforced
+- **UX**: Extreme white space, 1px borders only, no decorative cursor, grid strictly enforced, fades plus one signature motion (measurements that roll like an odometer)
 
 ## Tech Stack
 
@@ -83,10 +83,10 @@ FORMは、このデザイン研究のために作成した架空ブランドで�
 
 ## デザインコンセプト
 
-- **カラー**: ピュアホワイト × ほぼ黒 × ウォームサンド（アクセントのみ）
+- **カラー**: ピュアホワイト × ほぼ黒 × ウォームサンド（選んだ所だけ）
 - **フォント**: Bebas Neue（見出し）× Outfit（本文）
 - **世界観**: 建築事務所ポートフォリオ × クワイエットラグジュアリー
-- **UX**: 極端な余白、1pxボーダーのみ、装飾なし、アニメーション最小限、厳格グリッド
+- **UX**: 極端な余白、1pxボーダーのみ、装飾なし、厳格グリッド、動きはフェードと、桁が回る寸法の数字の1か所だけ
 
 ## 技術
 
